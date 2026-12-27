@@ -1,8 +1,8 @@
-name: CI/CD Pipeline
+name: CI/CD Pipeline overview
 
 on:
   push:
-    branches: [main, feature/test]
+    branches: [main]
 
 jobs:
   build:
