@@ -1,4 +1,4 @@
-name: CI/CD Pipeline overview
+name: CI/CD Pipeline
 
 on:
   push:
